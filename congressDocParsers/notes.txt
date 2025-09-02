@@ -1,0 +1,13 @@
+https://disclosures-clerk.house.gov/public_disc/financial-pdfs/year/id.pdf
+https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/year/id.pdf
+
+Filing Types:
+P= Periodic Transaction Report (Stock Buys)
+O= Financial Disclosure Original 
+A= Financial Disclosure Amendment
+X= Financial Disclosure Extension Request
+C= Financial Disclosure Report
+G= Gift Waiver
+W= Candidate Withdrawal
+H= New filer report
+E= Terminated employee exception
